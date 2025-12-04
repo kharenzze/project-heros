@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://b0akjtp3jeg21"]
+
+[ext_resource type="PackedScene" uid="uid://blfv86gr08edt" path="res://Card.tscn" id="1_0f027"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="Card" parent="." instance=ExtResource("1_0f027")]
+position = Vector2(49, 36)

@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3 uid="uid://blfv86gr08edt"]
+
+[ext_resource type="Script" uid="uid://bsrcpm6qgudnr" path="res://card.gd" id="1_21rx5"]
+[ext_resource type="Texture2D" uid="uid://cbgk4ed8ie2aq" path="res://paolo.jpg" id="1_dd2wi"]
+[ext_resource type="AudioStream" uid="uid://carotrqjaskqn" path="res://applause.mp3" id="3_3ujke"]
+
+[node name="Card" type="Node2D"]
+script = ExtResource("1_21rx5")
+
+[node name="Picture" type="Sprite2D" parent="."]
+texture = ExtResource("1_dd2wi")
+
+[node name="Applause" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_3ujke")
