@@ -10,5 +10,5 @@ script = ExtResource("1_21rx5")
 [node name="Picture" type="Sprite2D" parent="."]
 texture = ExtResource("1_dd2wi")
 
-[node name="Applause" type="AudioStreamPlayer" parent="."]
+[node name="AudioPlayer" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("3_3ujke")
